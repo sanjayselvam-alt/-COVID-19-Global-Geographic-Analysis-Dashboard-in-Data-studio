@@ -16,3 +16,96 @@ Key Highlights
 🎯 Interactive Filters & Drill-Down Analysis
 🎨 Modern Microsoft Azure-Inspired UI
 📌 Business Intelligence & Data Storytelling
+
+📌 Business Problem
+
+Organizations and public health authorities require clear, interactive dashboards to monitor COVID-19 statistics across countries and continents. Raw datasets are difficult to interpret, making it challenging to identify trends, compare regions, and support timely decision-making.
+
+This dashboard addresses these challenges by presenting COVID-19 data through intuitive visualizations, interactive filters, and executive-level KPIs, enabling users to quickly explore geographic patterns and pandemic trends.
+
+💡 Solution
+
+Developed an interactive dashboard using Google Looker Studio that transforms COVID-19 data into actionable insights through:
+
+Executive KPI scorecards
+Geographic analysis
+Trend analysis
+Country comparison
+Interactive filters
+Modern Microsoft Azure-inspired UI
+
+CSV Dataset
+      │
+      ▼
+Data Cleaning
+      │
+      ▼
+Google Looker Studio
+      │
+      ▼
+Interactive Dashboard
+      │
+      ▼
+Business Insights
+
+📈 Business Questions
+Which continent reported the highest COVID-19 cases?
+Which countries recorded the highest death counts?
+How did vaccination rates vary across continents?
+How did COVID-19 cases change over time?
+Which countries experienced the highest cases per million?
+Which regions had the highest testing volumes?
+
+🚀 Skills Demonstrated
+Dashboard Development
+Business Intelligence
+Data Visualization
+Geographic Analysis
+KPI Design
+Data Storytelling
+Interactive Reporting
+Data Cleaning
+UI/UX Design
+Analytical Thinking
+
+
+## 🏠 Executive Dashboard
+
+<img width="445" height="337" alt="Screenshot 2026-07-02 202746" src="https://github.com/user-attachments/assets/6154060c-3176-48dd-be80-d810c1f5fffa" />
+
+
+---
+
+## 🌍 Geographic Analysis
+
+![Geographic](screenshots/page2_geographic_analysis.png)
+
+---
+
+## 📈 Trend Analysis
+
+![Trend](screenshots/page3_trend_analysis.png)
+
+
+📊 Key Outcomes
+Built a multi-page interactive dashboard.
+Designed executive KPI scorecards for quick decision-making.
+Visualized country and continent-level COVID-19 statistics.
+Implemented interactive filtering and navigation.
+Applied modern dashboard design principles inspired by Microsoft Azure.
+Improved data storytelling through clear visual hierarchy and consistent layout.
+
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
+
+---
+
+### 👨‍💻 Developed by Varun S
+
+MBA – Business Analytics
+
+Data Analyst | Azure Data Engineering Enthusiast
+
+
