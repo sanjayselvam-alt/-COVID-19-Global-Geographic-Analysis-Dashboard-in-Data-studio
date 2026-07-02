@@ -71,14 +71,16 @@ Analytical Thinking
 
 ## 🏠 Executive Dashboard
 
-<img width="445" height="337" alt="Screenshot 2026-07-02 202746" src="https://github.com/user-attachments/assets/6154060c-3176-48dd-be80-d810c1f5fffa" />
+<img width="755" height="565" alt="image" src="https://github.com/user-attachments/assets/1aa09fed-7d4a-4cbd-8939-5427d907d69a" />
+
 
 
 ---
 
 ## 🌍 Geographic Analysis
 
-![Geographic](screenshots/page2_geographic_analysis.png)
+<img width="750" height="567" alt="Screenshot 2026-07-02 205046" src="https://github.com/user-attachments/assets/41e2cb52-7785-4ec2-b026-c99beede573c" />
+
 
 ---
 
