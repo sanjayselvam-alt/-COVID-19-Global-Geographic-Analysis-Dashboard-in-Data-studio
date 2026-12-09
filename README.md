@@ -104,10 +104,10 @@ If you found this project helpful, please consider giving it a ⭐ on GitHub.
 
 ---
 
-### 👨‍💻 Developed by Varun S
+### 👨‍💻 Developed by sanjayselvam
 
-MBA – Business Analytics
+BSC – COMPUTER THECHNOLOGY
 
-Data Analyst | Azure Data Engineering Enthusiast
+AI ENGINEER | Data analyst
 
 
