@@ -1,113 +1,64 @@
-# -COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio
-A business intelligence dashboard that visualizes global COVID-19 statistics, including cases, deaths, vaccinations, testing, and geographic distribution. Built with Google Looker Studio using an Azure-inspired dashboard design for interactive reporting and data storytelling.
+# COVID-19 Global Geographic Analysis Dashboard
 
-****📖 About This Project ****
-COVID-19 Global Geographic Analysis Dashboard
+An interactive **Google Looker Studio** dashboard for exploring global COVID-19 indicators, comparing regions, and presenting geographic and time-based patterns.
 
-The COVID-19 Global Geographic Analysis Dashboard is an interactive Business Intelligence project developed using Google Looker Studio to visualize and analyze global COVID-19 statistics. The dashboard transforms raw data into meaningful insights through executive KPI scorecards, geographic maps, trend analysis, and interactive filtering.
+> **Project type:** Forked dashboard / learning portfolio project  
+> **Visualization platform:** Google Looker Studio  
+> **Repository status:** Documentation and dashboard previews
 
-Designed with a Microsoft Azure-inspired interface, the dashboard enables users to monitor COVID-19 cases, deaths, vaccinations, testing, and country-level performance in a clean, intuitive, and data-driven environment. The project demonstrates dashboard design, data visualization, geographic analysis, and business storytelling skills while following modern BI development practices.
+## Overview
 
-Key Highlights
-🌍 Interactive Geographic Analysis
-📊 Executive KPI Dashboard
-📈 Trend Analysis & Time-Series Visualization
-🏥 Country & Continent Comparison
-🎯 Interactive Filters & Drill-Down Analysis
-🎨 Modern Microsoft Azure-Inspired UI
-📌 Business Intelligence & Data Storytelling
+This project explores how public-health data can be organized into an accessible business-intelligence dashboard. The dashboard focuses on global COVID-19 indicators such as reported cases, deaths, vaccinations, testing, and geographic distribution.
 
-📌 Business Problem
+The layout described in the source project uses an Azure-inspired visual style, KPI scorecards, geographic views, trend analysis, and interactive filtering.
 
-Organizations and public health authorities require clear, interactive dashboards to monitor COVID-19 statistics across countries and continents. Raw datasets are difficult to interpret, making it challenging to identify trends, compare regions, and support timely decision-making.
+## Questions the dashboard is designed to explore
 
-This dashboard addresses these challenges by presenting COVID-19 data through intuitive visualizations, interactive filters, and executive-level KPIs, enabling users to quickly explore geographic patterns and pandemic trends.
+- Which continents and countries report the highest case totals?
+- How do reported deaths compare across countries?
+- How do vaccination indicators vary by region?
+- How do reported cases change over time?
+- Which regions show higher case rates per million people?
+- How do testing indicators differ between countries?
 
-💡 Solution
+## Dashboard previews
 
-Developed an interactive dashboard using Google Looker Studio that transforms COVID-19 data into actionable insights through:
+### Executive dashboard
 
-Executive KPI scorecards
-Geographic analysis
-Trend analysis
-Country comparison
-Interactive filters
-Modern Microsoft Azure-inspired UI
+<img width="755" alt="Executive dashboard preview" src="https://github.com/user-attachments/assets/1aa09fed-7d4a-4cbd-8939-5427d907d69a" />
 
-CSV Dataset
-      │
-      ▼
-Data Cleaning
-      │
-      ▼
-Google Looker Studio
-      │
-      ▼
-Interactive Dashboard
-      │
-      ▼
-Business Insights
+### Geographic analysis
 
-📈 Business Questions
-Which continent reported the highest COVID-19 cases?
-Which countries recorded the highest death counts?
-How did vaccination rates vary across continents?
-How did COVID-19 cases change over time?
-Which countries experienced the highest cases per million?
-Which regions had the highest testing volumes?
+<img width="750" alt="Geographic analysis preview" src="https://github.com/user-attachments/assets/41e2cb52-7785-4ec2-b026-c99beede573c" />
 
-🚀 Skills Demonstrated
-Dashboard Development
-Business Intelligence
-Data Visualization
-Geographic Analysis
-KPI Design
-Data Storytelling
-Interactive Reporting
-Data Cleaning
-UI/UX Design
-Analytical Thinking
+## Concepts explored
 
+- Business intelligence and dashboard organization
+- KPI and scorecard design
+- Geographic and time-series visualization
+- Country and continent comparisons
+- Interactive filters and data exploration
+- Data storytelling and visual hierarchy
 
-## 🏠 Executive Dashboard
+## Data and reproducibility
 
-<img width="755" height="565" alt="image" src="https://github.com/user-attachments/assets/1aa09fed-7d4a-4cbd-8939-5427d907d69a" />
+This repository currently contains the README and license file; it does **not** include the raw dataset, a database, or an exported Looker Studio report. The figures shown in the dashboard depend on the dashboard's underlying data source and should be checked against that source before being used for research or decisions.
 
+To make this project easier to reproduce, future updates should add:
+1. A shareable Looker Studio report link, if the report owner permits public access.
+2. Dataset name, source URL, coverage period, and refresh date.
+3. Tracked screenshots or a short walkthrough of the report pages.
 
+## Attribution
 
----
+This repository is a **fork** of the original project by [varun642002](https://github.com/varun642002/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio). Credit for the upstream project belongs to its original author. This fork is kept as part of Sanju's learning portfolio; any further changes should be described accurately in the commit history.
 
-## 🌍 Geographic Analysis
+Please retain the upstream attribution and applicable license notices when reusing or adapting the project.
 
-<img width="750" height="567" alt="Screenshot 2026-07-02 205046" src="https://github.com/user-attachments/assets/41e2cb52-7785-4ec2-b026-c99beede573c" />
+## About
 
+**Sanju**  
+Computer Technology student interested in Python, SQL/MySQL, data analysis, automation, and practical software projects.
 
----
-
-## 📈 Trend Analysis
-
-![Trend](screenshots/page3_trend_analysis.png)
-
-
-📊 Key Outcomes
-Built a multi-page interactive dashboard.
-Designed executive KPI scorecards for quick decision-making.
-Visualized country and continent-level COVID-19 statistics.
-Implemented interactive filtering and navigation.
-Applied modern dashboard design principles inspired by Microsoft Azure.
-Improved data storytelling through clear visual hierarchy and consistent layout.
-
-
-## ⭐ Support
-
-If you found this project helpful, please consider giving it a ⭐ on GitHub.
-
----
-
-### 👨‍💻 Developed by sanjayselvam
-
-BSC – COMPUTER THECHNOLOGY
-
-AI ENGINEER | Data analysist
-
+- GitHub: [@sanjayselvam-alt](https://github.com/sanjayselvam-alt)
 
