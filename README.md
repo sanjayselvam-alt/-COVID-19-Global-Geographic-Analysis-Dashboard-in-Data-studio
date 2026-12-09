@@ -108,6 +108,6 @@ If you found this project helpful, please consider giving it a ⭐ on GitHub.
 
 BSC – COMPUTER THECHNOLOGY
 
-AI ENGINEER | Data analyst
+AI ENGINEER | Data analysist
 
 
