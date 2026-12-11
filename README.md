@@ -51,7 +51,7 @@ To make this project easier to reproduce, future updates should add:
 
 ## Attribution
 
-This repository is a **fork** of the original project by [varun642002](https://github.com/varun642002/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio). Credit for the upstream project belongs to its original author. This fork is kept as part of Sanju's learning portfolio; any further changes should be described accurately in the commit history.
+This repository is a **fork** of the original project by [sanjay](https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio). Credit for the upstream project belongs to its original author. This fork is kept as part of Sanju's learning portfolio; any further changes should be described accurately in the commit history.
 
 Please retain the upstream attribution and applicable license notices when reusing or adapting the project.
 
