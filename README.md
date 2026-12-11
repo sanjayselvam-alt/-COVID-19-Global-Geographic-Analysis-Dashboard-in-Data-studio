@@ -55,10 +55,10 @@ This repository is a **fork** of the original project by [sanjay](https://github
 
 Please retain the upstream attribution and applicable license notices when reusing or adapting the project.
 
-## About
+## Portfolio Maintainer
 
-**Sanju**  
-Computer Technology student interested in Python, SQL/MySQL, data analysis, automation, and practical software projects.
+**Sanjay Selvam (Sanju)**  
+GitHub: [@sanjayselvam-alt](https://github.com/sanjayselvam-alt)
 
-- GitHub: [@sanjayselvam-alt](https://github.com/sanjayselvam-alt)
+*This maintainer credit does not replace or claim the original upstream authorship.*
 
