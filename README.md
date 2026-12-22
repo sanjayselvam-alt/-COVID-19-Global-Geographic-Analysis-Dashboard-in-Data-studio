@@ -1,16 +1,16 @@
 # COVID-19 Global Geographic Analysis Dashboard
 
-An interactive **Google Looker Studio** dashboard for exploring global COVID-19 indicators, comparing regions, and presenting geographic and time-based patterns.
-
-> **Project type:** Forked dashboard / learning portfolio project  
-> **Visualization platform:** Google Looker Studio  
-> **Repository status:** Documentation and dashboard previews
+**Live project preview:** https://covid19-global-dashboard-preview.onrender.com/  
+**Source repository:** https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio  
+**Project type:** Forked dashboard / learning portfolio project  
+**Visualization platform:** Google Looker Studio  
+**Portfolio maintainer:** Sanjay Selvam (Sanju)
 
 ## Overview
 
-This project explores how public-health data can be organized into an accessible business-intelligence dashboard. The dashboard focuses on global COVID-19 indicators such as reported cases, deaths, vaccinations, testing, and geographic distribution.
+This project explores how public-health data can be organized into an accessible business-intelligence dashboard. The planned dashboard views global COVID-19 indicators such as reported cases, deaths, vaccinations, testing, and geographic distribution.
 
-The layout described in the source project uses an Azure-inspired visual style, KPI scorecards, geographic views, trend analysis, and interactive filtering.
+The documented layout uses an Azure-inspired visual style, KPI scorecards, geographic views, trend analysis, and interactive filtering.
 
 ## Questions the dashboard is designed to explore
 
@@ -23,13 +23,14 @@ The layout described in the source project uses an Azure-inspired visual style, 
 
 ## Dashboard previews
 
-### Executive dashboard
+The original README screenshots are available in the GitHub project record:
 
-<img width="755" alt="Executive dashboard preview" src="https://github.com/user-attachments/assets/1aa09fed-7d4a-4cbd-8939-5427d907d69a" />
+- [Executive dashboard screenshot preview](https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio#dashboard-previews)
+- [Geographic analysis screenshot preview](https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio#dashboard-previews)
 
-### Geographic analysis
+## Live project preview
 
-<img width="750" alt="Geographic analysis preview" src="https://github.com/user-attachments/assets/41e2cb52-7785-4ec2-b026-c99beede573c" />
+The [public project preview page](https://covid19-global-dashboard-preview.onrender.com/) is a static case-study page describing the dashboard scope and linking to the original screenshots. It is **not** the original interactive Looker Studio report.
 
 ## Concepts explored
 
@@ -40,25 +41,23 @@ The layout described in the source project uses an Azure-inspired visual style, 
 - Interactive filters and data exploration
 - Data storytelling and visual hierarchy
 
-## Data and reproducibility
+## Data and reproducibility — current limitation
 
-This repository currently contains the README and license file; it does **not** include the raw dataset, a database, or an exported Looker Studio report. The figures shown in the dashboard depend on the dashboard's underlying data source and should be checked against that source before being used for research or decisions.
+This repository currently contains project documentation, a license file and the static preview page. It does **not** contain the raw dataset, a database, or an exported Looker Studio report. A public Looker Studio share link, dataset name/source, coverage period and refresh date have not been provided.
 
-To make this project easier to reproduce, future updates should add:
-1. A shareable Looker Studio report link, if the report owner permits public access.
-2. Dataset name, source URL, coverage period, and refresh date.
-3. Tracked screenshots or a short walkthrough of the report pages.
+Consequently, the live preview must not be described as a live COVID-19 data feed, and the screenshots must not be interpreted as current case statistics. Before using any figures for research or decisions, verify the dashboard's underlying source, definitions and reporting dates.
 
 ## Attribution
 
-This repository is a **fork** of the original project by [sanjay](https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio). Credit for the upstream project belongs to its original author. This fork is kept as part of Sanju's learning portfolio; any further changes should be described accurately in the commit history.
+This repository is a **fork** of the upstream project by [Varun (varun642002)](https://github.com/varun642002). Credit for the original project and its applicable license notices remains with the upstream author. Sanjay Selvam (Sanju) maintains this fork's portfolio documentation and preview page; this does not transfer or claim the original authorship.
 
 Please retain the upstream attribution and applicable license notices when reusing or adapting the project.
 
-## Portfolio Maintainer
+## Portfolio maintainer
 
 **Sanjay Selvam (Sanju)**  
 GitHub: [@sanjayselvam-alt](https://github.com/sanjayselvam-alt)
 
-*This maintainer credit does not replace or claim the original upstream authorship.*
+---
 
+[Open the live preview](https://covid19-global-dashboard-preview.onrender.com/) · [Open the source repository](https://github.com/sanjayselvam-alt/-COVID-19-Global-Geographic-Analysis-Dashboard-in-Data-studio)
